@@ -18,7 +18,7 @@
 ---
 
 <div>
-  <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smileys/Robot.png" alt="Robotics" width="160" />
+  <img align="right" src="https://media.tenor.com/R3pXJ_F91oAAAAAi/circuit-board.gif" alt="Circuit Board Animation" width="160" />
 
   ## 👨‍💻 About Me
 
@@ -26,8 +26,8 @@
   - 🤖 I'm deeply passionate about **Integrated Computer Engineering, Robotics, Computer Vision, and IoT Systems**.
   - ⚡ Eager to specialize in Embedded Systems and develop intelligent hardware-software solutions.
   - 📬 Have a project or collaboration in mind? Let’s connect!
-  
-  <br clear="all">
+
+  <br clear="both">
 </div>
 
 ---
