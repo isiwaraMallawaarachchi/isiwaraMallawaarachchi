@@ -2,10 +2,10 @@
   
   # Isiwara Mallawaarachchi
   
-  ### `CSE Undergraduate` • `Robotics & IoT Developer` • `Competitive Programmer`
+  ### `CSE Undergraduate` • `Robotics & IoT Developer`
 
   <p>
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Building+Botato+for+SL+Robotics+Challenge;Exploring+Computer+Vision+%26+IoT;Solving+algorithms+on+HackerRank;Chairperson+at+Trinity+Showdown" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Specializing+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
   </p>
   
   <a href="https://github.com/isiwaraMallawaarachchi"><img src="https://img.shields.io/github/followers/isiwaraMallawaarachchi?label=Followers&style=social" alt="GitHub Badge"></a>
@@ -20,11 +20,10 @@
 
   ## 👨‍💻 About Me
 
-  - 🎓 I’m a **Computer Science & Engineering** undergraduate at the **University of Moratuwa** and serve as the batch representative for my cohort.
+  - 🎓 I’m a **Computer Science & Engineering** undergraduate at the **University of Moratuwa**.
   - 🤖 I'm deeply passionate about **Integrated Computer Engineering, Robotics, Computer Vision, and IoT Systems**.
-  - 🚀 Currently designing and building **Botato**, an autonomous maze-solving and line-following robot, and exploring Micromouse algorithms.
-  - 💻 I regularly tackle data structures and algorithms on platforms like **HackerRank** and **CodeChef**.
-  - 🎮 Beyond code, I'm the Chairperson for the **Trinity Showdown** Inter-University E-Sports Tournament and enjoy vector graphic design and audio editing.
+  - ⚡ Eager to specialize in Embedded Systems and develop intelligent hardware-software solutions.
+  - 📬 Have a project or collaboration in mind? Let’s connect!
   
 </div>
 
@@ -33,8 +32,9 @@
 <div align="center">
   <h2>🛠️ Tech Stack & Hardware</h2>
   
-  <p><b>Languages, OS & Software</b></p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,linux,ubuntu,windows,vscode,idea,clion,figma,github&perline=6" alt="Software Stack" />
+  <p><b>Languages & Software</b></p>
+  <!-- Removed Windows, Ubuntu, Linux, IntelliJ, and CLion per your request -->
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,vscode,figma,github&perline=7" alt="Software Stack" />
   
   <br><br>
   
@@ -71,9 +71,6 @@
   </a>
   <a href="mailto:YOUR_EMAIL@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://hackerrank.com/YOUR_HACKERRANK" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
 </div>
 
