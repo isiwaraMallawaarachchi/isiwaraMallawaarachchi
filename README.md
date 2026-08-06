@@ -2,10 +2,10 @@
   
   # Isiwara Mallawaarachchi
   
-  ### `Software Engineer` • `Robotics Enthusiast` • `Developer`
+  ### `CSE Undergraduate` • `Robotics & IoT Developer` • `Competitive Programmer`
 
   <p>
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=440&lines=Welcome+to+my+profile!;I+build+things+for+the+web;Always+learning+new+tech" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Building+Botato+for+SL+Robotics+Challenge;Exploring+Computer+Vision+%26+IoT;Solving+algorithms+on+HackerRank;Chairperson+at+Trinity+Showdown" alt="Typing SVG" /></a>
   </p>
   
   <a href="https://github.com/isiwaraMallawaarachchi"><img src="https://img.shields.io/github/followers/isiwaraMallawaarachchi?label=Followers&style=social" alt="GitHub Badge"></a>
@@ -15,23 +15,37 @@
 
 ---
 
-<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="200" />
+<div>
+  <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="Research" width="180" />
 
-## 👨‍💻 About Me
+  ## 👨‍💻 About Me
 
-- 🎓 I’m currently studying **Computer Science & Engineering** at **University of Moratuwa**
-- 💡 Passionate about **Machine Learning, Web Dev, Robotics, IoT**
-- 🚀 Currently exploring **Full Stack Development**
-- 📬 Have a project or collaboration in mind? Let’s connect!
-
-<br>
+  - 🎓 I’m a **Computer Science & Engineering** undergraduate at the **University of Moratuwa** and serve as the batch representative for my cohort.
+  - 🤖 I'm deeply passionate about **Integrated Computer Engineering, Robotics, Computer Vision, and IoT Systems**.
+  - 🚀 Currently designing and building **Botato**, an autonomous maze-solving and line-following robot, and exploring Micromouse algorithms.
+  - 💻 I regularly tackle data structures and algorithms on platforms like **HackerRank** and **CodeChef**.
+  - 🎮 Beyond code, I'm the Chairperson for the **Trinity Showdown** Inter-University E-Sports Tournament and enjoy vector graphic design and audio editing.
+  
+</div>
 
 ---
 
 <div align="center">
-  <h2>💻 Tech Stack & Tools</h2>
-  <!-- You can change the icons here by editing the names after "i=" (e.g. java, python, react) -->
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nodejs,html,css,mysql,git,docker,vscode&perline=6" alt="Tech Stack" />
+  <h2>🛠️ Tech Stack & Hardware</h2>
+  
+  <p><b>Languages, OS & Software</b></p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,linux,ubuntu,windows,vscode,idea,clion,figma,github&perline=6" alt="Software Stack" />
+  
+  <br><br>
+  
+  <p><b>Hardware, Tools & EDA</b></p>
+  <img src="https://img.shields.io/badge/ESP32-323330?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino_Nano_/_Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=PlatformIO&logoColor=white" />
+  <br>
+  <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Xilinx_Vivado-E3008C?style=for-the-badge&logo=fpga&logoColor=white" />
+  <img src="https://img.shields.io/badge/VHDL-00599C?style=for-the-badge&logo=c&logoColor=white" />
 </div>
 
 ---
@@ -55,11 +69,11 @@
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://twitter.com/YOUR_TWITTER" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white" alt="X"/>
-  </a>
   <a href="mailto:YOUR_EMAIL@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://hackerrank.com/YOUR_HACKERRANK" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
 </div>
 
