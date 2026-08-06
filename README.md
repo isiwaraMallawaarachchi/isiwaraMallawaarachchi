@@ -2,7 +2,7 @@
   
   # Isiwara Mallawaarachchi
   
-  ### `CSE Undergraduate` • `Robotics & IoT Developer`
+  ### `CSE Undergrad` • `Robotics & IoT Enthusiast`
 
   ![Pixel Art Banner](https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104)
 
