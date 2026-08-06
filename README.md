@@ -1,15 +1,15 @@
 <div align="center">
   
-  # YOUR NAME
+  # Isiwara Mallawaarachchi
   
-  ### `Software Engineer` • `Tech Enthusiast` • `Developer`
+  ### `Software Engineer` • `Robotics Enthusiast` • `Developer`
 
   <p>
     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=440&lines=Welcome+to+my+profile!;I+build+things+for+the+web;Always+learning+new+tech" alt="Typing SVG" /></a>
   </p>
   
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=social" alt="GitHub Badge"></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=flat-square&label=Profile+Views" alt="profile views"/>
+  <a href="https://github.com/isiwaraMallawaarachchi"><img src="https://img.shields.io/github/followers/isiwaraMallawaarachchi?label=Followers&style=social" alt="GitHub Badge"></a>
+  <img src="https://komarev.com/ghpvc/?username=isiwaraMallawaarachchi&color=blueviolet&style=flat-square&label=Profile+Views" alt="profile views"/>
   
 </div>
 
@@ -19,9 +19,9 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 I’m currently studying **[Your Degree/Course]** at **[Your University/School]**
-- 💡 Passionate about **[Your Interests, e.g., Machine Learning, Web Dev]**
-- 🚀 Currently exploring **[What you are learning right now]**
+- 🎓 I’m currently studying **Computer Science & Engineering** at **University of Moratuwa**
+- 💡 Passionate about **Machine Learning, Web Dev, Robotics, IoT**
+- 🚀 Currently exploring **Full Stack Development**
 - 📬 Have a project or collaboration in mind? Let’s connect!
 
 <br>
@@ -44,12 +44,12 @@
 <table align="center">
 <tr border="none">
 <td width="50%" align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=radical&show_icons=true&count_private=true" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=isiwaraMallawaarachchi&theme=radical&show_icons=true&count_private=true" />
   <br></br>
-  <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&hide_border=false" /> 
+  <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=isiwaraMallawaarachchi&theme=radical&hide_border=false" /> 
 </td>
 <td width="50%" align="center">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=radical&hide_border=false&no-bg=true&no-frame=true&langs_count=8"/>
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=isiwaraMallawaarachchi&theme=radical&hide_border=false&no-bg=true&no-frame=true&langs_count=8"/>
   </td>
 </tr>
 </table>
