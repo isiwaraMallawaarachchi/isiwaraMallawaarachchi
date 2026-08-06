@@ -1,16 +1,78 @@
-## Hi there 👋
+<div align="center">
+  
+  # YOUR NAME
+  
+  ### `Software Engineer` • `Tech Enthusiast` • `Developer`
 
-<!--
-**isiwaraMallawaarachchi/isiwaraMallawaarachchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=440&lines=Welcome+to+my+profile!;I+build+things+for+the+web;Always+learning+new+tech" alt="Typing SVG" /></a>
+  </p>
+  
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=social" alt="GitHub Badge"></a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=flat-square&label=Profile+Views" alt="profile views"/>
+  
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="200" />
+
+## 👨‍💻 About Me
+
+- 🎓 I’m currently studying **[Your Degree/Course]** at **[Your University/School]**
+- 💡 Passionate about **[Your Interests, e.g., Machine Learning, Web Dev]**
+- 🚀 Currently exploring **[What you are learning right now]**
+- 📬 Have a project or collaboration in mind? Let’s connect!
+
+<br>
+
+---
+
+<div align="center">
+  <h2>💻 Tech Stack & Tools</h2>
+  <!-- You can change the icons here by editing the names after "i=" (e.g. java, python, react) -->
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nodejs,html,css,mysql,git,docker,vscode&perline=6" alt="Tech Stack" />
+</div>
+
+---
+
+<div align="center">
+  <h2>📈 My GitHub Stats</h2>
+</div>
+
+<p align="center">
+<table align="center">
+<tr border="none">
+<td width="50%" align="center">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=radical&show_icons=true&count_private=true" />
+  <br></br>
+  <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&hide_border=false" /> 
+</td>
+<td width="50%" align="center">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=radical&hide_border=false&no-bg=true&no-frame=true&langs_count=8"/>
+  </td>
+</tr>
+</table>
+</p>
+
+---
+
+<div align="center">
+  <h2>🌐 Connect With Me</h2>
+  
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://twitter.com/YOUR_TWITTER" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white" alt="X"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</div>
