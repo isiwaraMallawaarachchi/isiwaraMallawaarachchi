@@ -7,7 +7,7 @@
   ![Pixel Art Banner](https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104)
 
   <p>
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Specializing+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Interested+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
   </p>
   
   <a href="https://github.com/isiwaraMallawaarachchi"><img src="https://img.shields.io/github/followers/isiwaraMallawaarachchi?label=Followers&style=social" alt="GitHub Badge"></a>
