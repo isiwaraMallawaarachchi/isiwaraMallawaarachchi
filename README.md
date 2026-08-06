@@ -71,8 +71,8 @@
 
 <h4 align="center">Simulation & CAD Software</h4>
 <p align="center">
-  <img alt="Autodesk Fusion" src="https://img.shields.io/badge/Autodesk%20Fusion-%230696D7.svg?style=for-the-badge&logo=autodesk&logoColor=white">
   <img alt="Xilinx Vivado" src="https://img.shields.io/badge/Xilinx%20Vivado-%23E3008C.svg?style=for-the-badge&logo=xilinx&logoColor=white">
+  <img alt="Autodesk Fusion" src="https://img.shields.io/badge/Autodesk%20Fusion-%230696D7.svg?style=for-the-badge&logo=autodesk&logoColor=white">
 </p>
 
 <h4 align="center">Tools</h4>
