@@ -68,7 +68,7 @@
 <h4 align="center">Simulation & CAD Software</h4>
 <p align="center">
   <img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Autodesk Fusion" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Xilinx%20Vivado-E3008C?style=for-the-badge&color=E3008C&textColor=white" alt="Xilinx Vivado">
+  <img src="./assets/my-icon.svg" alt="My Custom Icon" width="50" />
 </p>
 
 <h4 align="center">Tools</h4>
