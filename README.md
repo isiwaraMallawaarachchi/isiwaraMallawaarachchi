@@ -4,6 +4,8 @@
   
   ### `CSE Undergraduate` • `Robotics & IoT Developer`
 
+  ![Pixel Art Banner](https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104)
+
   <p>
     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Specializing+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
   </p>
@@ -86,6 +88,7 @@
   <img alt="CLion" src="https://img.shields.io/badge/CLion-000000.svg?style=for-the-badge&logo=clion&logoColor=white">
   <img alt="PyCharm" src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green">
   <img alt="VS Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+  <img alt="STM32CubeIDE" src="https://img.shields.io/badge/STM32CubeIDE-%2300699C.svg?style=for-the-badge&logo=stmicroelectronics&logoColor=white">
 </p>
 
 <h4 align="center">Operating Systems</h4>
