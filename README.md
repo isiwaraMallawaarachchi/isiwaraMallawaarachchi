@@ -2,12 +2,12 @@
   
   # Isiwara Mallawaarachchi
   
-  ### `CSE Undergraduate` • `Robotics & IoT Developer`
+  ### `CSE Undergrad` • `Robotics & IoT Enthusiast`
 
   ![Pixel Art Banner](https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104)
 
   <p>
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Specializing+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Interested+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
   </p>
   
   <a href="https://github.com/isiwaraMallawaarachchi"><img src="https://img.shields.io/github/followers/isiwaraMallawaarachchi?label=Followers&style=social" alt="GitHub Badge"></a>
@@ -71,8 +71,8 @@
 
 <h4 align="center">Simulation & CAD Software</h4>
 <p align="center">
-  <img alt="Xilinx Vivado" src="https://img.shields.io/badge/Xilinx%20Vivado-%23E3008C.svg?style=for-the-badge&logo=xilinx&logoColor=white">
   <img alt="Autodesk Fusion" src="https://img.shields.io/badge/Autodesk%20Fusion-%230696D7.svg?style=for-the-badge&logo=autodesk&logoColor=white">
+  <img alt="Xilinx Vivado" src="https://img.shields.io/badge/Xilinx%20Vivado-%23E3008C.svg?style=for-the-badge&logo=xilinx&logoColor=white">
 </p>
 
 <h4 align="center">Tools</h4>
@@ -104,7 +104,7 @@
 <div align="center">
   <h2>🌐 Connect With Me</h2>
   
-  <a href="www.linkedin.com/in/isiwara-mallawaarachchi-018299359" target="_blank">
+  <a href="https://www.linkedin.com/in/isiwara-mallawaarachchi-018299359" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:isiwaramallawarachchi@gmail.com">
