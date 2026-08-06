@@ -17,18 +17,16 @@
 
 ---
 
-<div>
-  <img align="right" src="https://media.tenor.com/R3pXJ_F91oAAAAAi/circuit-board.gif" alt="Circuit Board Animation" width="160" />
+## 👨‍💻 About Me
 
-  ## 👨‍💻 About Me
+<img align="right" src="https://private-user-images.githubusercontent.com/74038190/271839856-3b4607a1-1cc6-41f1-926f-892ae880e7a5.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU5OTk4NjIsIm5iZiI6MTc4NTk5OTU2MiwicGF0aCI6Ii83NDAzODE5MC8yNzE4Mzk4NTYtM2I0NjA3YTEtMWNjNi00MWYxLTkyNmYtODkyYWU4ODBlN2E1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA2VDA2NTkyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWExNjM4NzVkOTE0NjZmNDIyODU0MTQ4ZjVlOThhNTYzZTJmMTZjMzkyOTkzMjk0MTAzZjhhZWI0MTg0NWUyNWYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.sUHippKiYXsSoV-d2DbheLfF_uFpLuy32UE7D4PCz0I" alt="Typing Animation" width="160" />
 
-  - 🎓 I’m a **Computer Science & Engineering** undergraduate at the **University of Moratuwa**.
-  - 🤖 I'm deeply passionate about **Integrated Computer Engineering, Robotics, Computer Vision, and IoT Systems**.
-  - ⚡ Eager to specialize in Embedded Systems and develop intelligent hardware-software solutions.
-  - 📬 Have a project or collaboration in mind? Let’s connect!
+- 🎓 I’m a **Computer Science & Engineering** undergraduate at the **University of Moratuwa**.
+- 🤖 I'm deeply passionate about **Integrated Computer Engineering, Robotics, Computer Vision, and IoT Systems**.
+- ⚡ Eager to specialize in Embedded Systems and develop intelligent hardware-software solutions.
+- 📬 Have a project or collaboration in mind? Let’s connect!
 
-  <br clear="both">
-</div>
+<br clear="both">
 
 ---
 
