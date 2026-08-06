@@ -36,8 +36,8 @@
 
 <h4 align="center">Languages</h4>
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=c" alt="C" width="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="50" />&nbsp;&nbsp;&nbsp;
   <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="50" />&nbsp;&nbsp;&nbsp;
   <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="50" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" />&nbsp;&nbsp;&nbsp;
@@ -50,8 +50,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" width="50" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" width="50" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" alt="OpenCV" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/platformio/0162D1" alt="PlatformIO" width="50" />
 </p>
 
 <h4 align="center">Databases</h4>
@@ -70,15 +68,14 @@
 <h4 align="center">Simulation & CAD Software</h4>
 <p align="center">
   <img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Autodesk Fusion" width="50" />&nbsp;&nbsp;&nbsp;
-  <img alt="Xilinx Vivado" src="https://img.shields.io/badge/Xilinx%20Vivado-%23E3008C.svg?style=for-the-badge&logo=xilinx&logoColor=white">&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="50" />
+  <img src="https://img.shields.io/badge/Xilinx%20Vivado-E3008C?style=for-the-badge&color=E3008C&textColor=white" alt="Xilinx Vivado">
 </p>
 
 <h4 align="center">Tools</h4>
 <p align="center">
   <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="50" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="50" />
+  <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="50" />
 </p>
 
 <h4 align="center">IDEs</h4>
