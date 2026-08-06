@@ -33,8 +33,7 @@
   <h2>🛠️ Tech Stack & Hardware</h2>
   
   <p><b>Languages & Software</b></p>
-  <!-- Removed Windows, Ubuntu, Linux, IntelliJ, and CLion per your request -->
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,vscode,figma,github&perline=7" alt="Software Stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,react,nextjs,spring,nodejs,docker,git&perline=6" alt="Software Stack" />
   
   <br><br>
   
@@ -55,8 +54,8 @@
 </div>
 
 <p align="center">
-  <img width="51%" src="https://github-readme-stats.vercel.app/api?username=isiwaraMallawaarachchi&show_icons=true&theme=radical&count_private=true">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isiwaraMallawaarachchi&theme=radical&layout=compact&langs_count=8">
+  <img width="51%" src="https://github-readme-stats-gules-two-98.vercel.app/api?username=isiwaraMallawaarachchi&show_icons=true&theme=radical&count_private=true">
+  <img width="45%" src="https://github-readme-stats-gules-two-98.vercel.app/api/top-langs/?username=isiwaraMallawaarachchi&theme=radical&layout=compact&langs_count=8">
   <br>
   <img width="97%" src="https://github-readme-streak-stats.herokuapp.com/?user=isiwaraMallawaarachchi&theme=radical&hide_border=false">
 </p>
