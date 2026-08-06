@@ -29,38 +29,74 @@
 
 ---
 
-<div align="center">
-  <h2>🛠️ Tech Stack & Hardware</h2>
-  
-  <p><b>Languages & Software</b></p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,react,nextjs,spring,nodejs,docker,git&perline=6" alt="Software Stack" />
-  
-  <br><br>
-  
-  <p><b>Hardware, Tools & EDA</b></p>
-  <img src="https://img.shields.io/badge/ESP32-323330?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino_Nano_/_Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=PlatformIO&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Xilinx_Vivado-E3008C?style=for-the-badge&logo=fpga&logoColor=white" />
-  <img src="https://img.shields.io/badge/VHDL-00599C?style=for-the-badge&logo=c&logoColor=white" />
-</div>
+<br>
 
----
+<h2 align="center">🛠️ My Skills & Experience</h2>
 
-<div align="center">
-  <h2>📈 My GitHub Stats</h2>
-</div>
-
+<h4 align="center">Languages</h4>
 <p align="center">
-  <img width="51%" src="https://github-readme-stats-gules-two-98.vercel.app/api?username=isiwaraMallawaarachchi&show_icons=true&theme=radical&count_private=true">
-  <img width="45%" src="https://github-readme-stats-gules-two-98.vercel.app/api/top-langs/?username=isiwaraMallawaarachchi&theme=radical&layout=compact&langs_count=8">
-  <br>
-  <img width="97%" src="https://github-readme-streak-stats.herokuapp.com/?user=isiwaraMallawaarachchi&theme=radical&hide_border=false">
+  <img alt="C" src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
+  <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
+  <img alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="VHDL" src="https://img.shields.io/badge/VHDL-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
+</p>
+
+<h4 align="center">Frameworks & Libraries</h4>
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-%23006BB7.svg?style=for-the-badge&logo=opencv&logoColor=white">
+  <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-%230162D1.svg?style=for-the-badge&logo=platformio&logoColor=white">
+</p>
+
+<h4 align="center">Databases</h4>
+<p align="center">
+  <img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
+</p>
+
+<h4 align="center">Hardware & Embedded</h4>
+<p align="center">
+  <img alt="STM32" src="https://img.shields.io/badge/STM32-%2303234B.svg?style=for-the-badge&logo=stmicroelectronics&logoColor=white">
+  <img alt="ESP32" src="https://img.shields.io/badge/ESP32-%23E7352C.svg?style=for-the-badge&logo=espressif&logoColor=white">
+  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white">
+</p>
+
+<h4 align="center">Simulation & CAD Software</h4>
+<p align="center">
+  <img alt="Autodesk Fusion" src="https://img.shields.io/badge/Autodesk%20Fusion-%230696D7.svg?style=for-the-badge&logo=autodesk&logoColor=white">
+  <img alt="Xilinx Vivado" src="https://img.shields.io/badge/Xilinx%20Vivado-%23E3008C.svg?style=for-the-badge&logo=xilinx&logoColor=white">
+</p>
+
+<h4 align="center">Tools</h4>
+<p align="center">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
+</p>
+
+<h4 align="center">IDEs</h4>
+<p align="center">
+  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white">
+  <img alt="CLion" src="https://img.shields.io/badge/CLion-000000.svg?style=for-the-badge&logo=clion&logoColor=white">
+  <img alt="PyCharm" src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green">
+  <img alt="VS Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+</p>
+
+<h4 align="center">Operating Systems</h4>
+<p align="center">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
 </p>
 
 ---
+
+<br>
 
 <div align="center">
   <h2>🌐 Connect With Me</h2>
