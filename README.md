@@ -16,8 +16,6 @@
 
 </div>
 
----
-
 ## About Me
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" width="130" alt="Typing Animation" />
@@ -28,8 +26,6 @@ Mostly working with **systems software, embedded systems, robotics, computer vis
 I write software that talks to hardware. Occasionally, the hardware talks back.
 
 <br clear="both">
-
----
 
 <h2 align="center">My Toolbox</h2>
 
