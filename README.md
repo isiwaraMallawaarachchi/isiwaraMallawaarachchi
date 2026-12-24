@@ -31,27 +31,38 @@ I write software that talks to hardware. Occasionally, the hardware talks back.
 
 ---
 
+<h2 align="center">My Toolbox</h2>
+
 <div align="center">
 
-## My Toolbox
+  <h5>Systems & Embedded</h5>
+  <p>
+    <img height="32" src="https://skillicons.dev/icons?i=c,cpp,python,linux,bash&theme=dark" />
+    <img height="32" src="https://cdn.simpleicons.org/stmicroelectronics/4682B4" />
+    <img height="32" src="https://cdn.simpleicons.org/espressif/E7352C" />
+    <img height="32" src="https://skillicons.dev/icons?i=arduino&theme=dark" />
+  </p>
 
-**Systems & Embedded**
+  <h5>Robotics, Simulation & Hardware Design</h5>
+  <p>
+    <img height="26" src="https://raw.githubusercontent.com/google-deepmind/mujoco/main/banner.png" />
+    &nbsp;&nbsp;
+    <img height="26" src="https://firmware.ardupilot.org/Tools/Logos/ArduPilot-Cleaned-Transparent.png" />
+    &nbsp;&nbsp;
+    <img height="30" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fusion360_Logo.svg" />
+    &nbsp;&nbsp;
+    <img height="30" src="https://commons.wikimedia.org/wiki/Special:FilePath/AMD_Vivado_logo.svg" />
+  </p>
 
-<img height="32" src="https://skillicons.dev/icons?i=c,cpp,python,linux,bash,arduino&theme=dark" alt="C, C++, Python, Linux, Bash, Arduino" />
-<img height="32" src="https://cdn.simpleicons.org/stmicroelectronics/4682B4" alt="STM32" />
-<img height="32" src="https://cdn.simpleicons.org/espressif/E7352C" alt="ESP32" />
+  <h5>Development Environment</h5>
+  <p>
+    <img height="32" src="https://skillicons.dev/icons?i=git,github,docker,vscode,clion&theme=dark" />
+  </p>
 
-**Engineering & Development**
-
-<img height="32" src="https://skillicons.dev/icons?i=git,github,docker,vscode,clion&theme=dark" alt="Development Tools" />
-<img height="32" src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Autodesk Fusion" />
-<img height="24" src="./assets/Xilinx_logo.svg" alt="Xilinx Vivado" />
-
-`MuJoCo` · `ArduPilot` · `Fusion` · `Vivado`
-
-**When the hardware needs a user interface...**
-
-<img height="30" src="https://skillicons.dev/icons?i=java,js,ts,react,nextjs,nodejs,spring,mysql,postgres&theme=dark" alt="Application Development" />
+  <h5>When the hardware needs a user interface...</h5>
+  <p>
+    <img height="28" src="https://skillicons.dev/icons?i=java,js,ts,react,nextjs,nodejs,spring,mysql,postgres&theme=dark" />
+  </p>
 
 </div>
 
