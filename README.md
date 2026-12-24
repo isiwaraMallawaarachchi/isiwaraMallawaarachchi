@@ -31,6 +31,8 @@ I write software that talks to hardware. Occasionally, the hardware talks back.
 
 ---
 
+<div align="center">
+
 ## My Toolbox
 
 **Systems & Embedded**
@@ -50,6 +52,8 @@ I write software that talks to hardware. Occasionally, the hardware talks back.
 **When the hardware needs a user interface...**
 
 <img height="30" src="https://skillicons.dev/icons?i=java,js,ts,react,nextjs,nodejs,spring,mysql,postgres&theme=dark" alt="Application Development" />
+
+</div>
 
 ---
 
