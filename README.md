@@ -6,9 +6,13 @@
 
 <img src="https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104" alt="Pixel Art Banner" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1500&color=6A5ACD&center=true&vCenter=true&width=600&lines=Closer+to+the+metal.;Hardware+doesn't+care+about+your+abstractions.;Turning+segmentation+faults+into+features." alt="Typing Animation" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1500&color=6A5ACD&center=true&vCenter=true&width=600&lines=Closer+to+the+metal.;Hardware+doesn't+care+about+your+abstractions.;Turning+segmentation+faults+into+features." alt="Typing Animation" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=isiwaraMallawaarachchi&color=blueviolet&style=flat-square&label=Profile+Views" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=isiwaraMallawaarachchi&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
+</p>
 
 </div>
 
