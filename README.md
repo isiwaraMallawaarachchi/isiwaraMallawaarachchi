@@ -1,116 +1,67 @@
 <div align="center">
-  
-  # Isiwara Mallawaarachchi
-  
-  ### `CSE Undergrad` • `Robotics & IoT Enthusiast`
 
-  ![Pixel Art Banner](https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104)
+# Isiwara Mallawaarachchi
 
-  <p>
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Exploring+Computer+Vision+%26+IoT;Interested+in+Embedded+Systems;Passionate+about+Robotics" alt="Typing SVG" /></a>
-  </p>
-  
-  <a href="https://github.com/isiwaraMallawaarachchi"><img src="https://img.shields.io/github/followers/isiwaraMallawaarachchi?label=Followers&style=social" alt="GitHub Badge"></a>
-  <img src="https://komarev.com/ghpvc/?username=isiwaraMallawaarachchi&color=blueviolet&style=flat-square&label=Profile+Views" alt="profile views"/>
-  
+`Systems Programming` • `Embedded Systems` • `Robotics`
+
+<img src="https://github.com/user-attachments/assets/e64bf5ee-9372-42ef-bc85-31588989c104" alt="Pixel Art Banner" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1500&color=6A5ACD&center=true&vCenter=true&width=600&lines=Closer+to+the+metal.;Hardware+doesn't+care+about+your+abstractions.;Turning+segmentation+faults+into+features." alt="Typing Animation" />
+
+<img src="https://komarev.com/ghpvc/?username=isiwaraMallawaarachchi&color=blueviolet&style=flat-square&label=Profile+Views" />
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" alt="Typing Animation" width="160" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" width="130" alt="Typing Animation" />
 
-- 🎓 I’m a **Computer Science & Engineering** undergraduate at the **University of Moratuwa**.
-- 🤖 I'm deeply passionate about **Integrated Computer Engineering, Robotics, Computer Vision, and IoT Systems**.
-- ⚡ Eager to specialize in Embedded Systems and develop intelligent hardware-software solutions.
-- 📬 Have a project or collaboration in mind? Let’s connect!
+CSE undergraduate at the **University of Moratuwa**.
+
+I like understanding what happens beneath the abstractions.
+
+Mostly working with **systems software, embedded systems, robotics, computer vision and simulation**.
+
+I write software that talks to hardware. Occasionally, the hardware talks back.
 
 <br clear="both">
 
 ---
 
-<br>
+## My Toolbox
 
-<h2 align="center">🛠️ My Skills & Experience</h2>
+**Systems & Embedded**
 
-<h4 align="center">Languages</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c" alt="C" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="50" />
-</p>
+<img height="32" src="https://skillicons.dev/icons?i=c,cpp,python,linux,bash,arduino&theme=dark" alt="C, C++, Python, Linux, Bash, Arduino" />
+<img height="32" src="https://cdn.simpleicons.org/stmicroelectronics/4682B4" alt="STM32" />
+<img height="32" src="https://cdn.simpleicons.org/espressif/E7352C" alt="ESP32" />
 
-<h4 align="center">Frameworks & Libraries</h4>
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" />
-</p>
+**Engineering & Development**
 
-<h4 align="center">Databases</h4>
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" />
-</p>
+<img height="32" src="https://skillicons.dev/icons?i=git,github,docker,vscode,clion&theme=dark" alt="Development Tools" />
+<img height="32" src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Autodesk Fusion" />
+<img height="24" src="./assets/Xilinx_logo.svg" alt="Xilinx Vivado" />
 
-<h4 align="center">Hardware & Embedded</h4>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/stmicroelectronics/03234B" alt="STM32" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/espressif/E7352C" alt="ESP32" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="Arduino" width="50" />
-</p>
+`MuJoCo` · `ArduPilot` · `Fusion` · `Vivado`
 
-<h4 align="center">Simulation & CAD Software</h4>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/autodesk/0696D7" alt="Autodesk Fusion" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/Xilinx_logo.svg" alt="Xilinx Vivado" width="120" style="vertical-align: middle;" />
-</p>
+**When the hardware needs a user interface...**
 
-<h4 align="center">Tools</h4>
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="50" />
-</p>
-
-<h4 align="center">IDEs</h4>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clion/clion-original.svg" alt="CLion" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" alt="PyCharm" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/stmicroelectronics/00699C" alt="STM32CubeIDE" width="50" />
-</p>
-
-<h4 align="center">Operating Systems</h4>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" width="50" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" alt="Windows" width="50" />
-</p>
+<img height="30" src="https://skillicons.dev/icons?i=java,js,ts,react,nextjs,nodejs,spring,mysql,postgres&theme=dark" alt="Application Development" />
 
 ---
 
-<br>
-
 <div align="center">
-  <h2>🌐 Connect With Me</h2>
-  
-  <a href="https://www.linkedin.com/in/isiwara-mallawaarachchi-018299359" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:isiwaramallawarachchi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</div>
 
-<br>
+<a href="https://www.linkedin.com/in/isiwara-mallawaarachchi-018299359">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="32" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:isiwaramallawarachchi@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" width="32" alt="Gmail" />
+</a>
 
-<div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" width="100%" alt="Footer Tech Animation" />
+*Less abstraction. More interaction with reality.*
+
 </div>
